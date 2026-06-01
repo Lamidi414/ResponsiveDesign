@@ -1,0 +1,65 @@
+*{
+  background: moccasin;
+}
+#main {
+  font-family: 'Open Sans', sans-serif;
+  color: #333;
+  line-height: 1.43;
+}
+/* ----- Heading ----------- */
+#title {
+  margin: 0;
+}
+#title h2 {
+  margin-left: 450px;
+  font-size: 1.8em;
+  font-weight: 900;
+  margin-bottom: 5px;
+}
+#title p {
+  text-align: center;
+  margin: 0;
+  margin-bottom: 20px;
+  font-size: 15px;
+  font-weight: 300;
+}
+
+/* --------Image div--------- */
+#img-div {
+  margin: 2px 0 2px 30px; 
+  display: flex;
+  position: relative;
+  justify-content: center;
+}
+#image {
+  width: 60%;
+  height: auto;
+  object-fit: cover;
+  text-align: center;
+  border-radius: 5px;
+  max-width: 100%;
+  display: block;
+}
+#img-caption {
+  position: absolute;
+  bottom: -30px;
+}
+
+/* -----------Context of the document------------- */
+#tribute-info {
+  margin: 50px 0 0 295px;
+}
+#tribute-info p {
+  margin: 20px 0 0;
+  width: 74%;
+  text-align: justify;
+  font-size: 16px;
+}
+#tribute-info h3 {
+  font-size: 22px;
+}
+#tribute-link {
+  text-decoration: none;
+  color: red;
+  cursor: pointer;
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>survey validation form</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1 id="title">Tech Career Survey Form</h1>
+    <p id="description">Survey on Key Challenges Faced by Software Engineering Students</p>
+    <form action="" id="survey-form">
+  
+        <label id="name-label">Enter Your Full Name: 
+          <input type="text" id="name" required placeholder="Name?"> 
+        </label>
+        <br><br>
+        <label id="email-label">Enter Your Email: 
+          <input type="email" id="email" required placeholder="Email address"> 
+        </label>
+        <br><br>
+        <label id="number-label">Enter Your Age: 
+          <input type="number" id="number" min="15" max="30" required placeholder="Min of 15 and Max of 30"> 
+        </label>
+
+      <fieldset>
+        <legend>What is your current employment status?</legend>
+        <label for="employed">Employed</label>S
+        <input type="radio" name="status" value="status" id="employed" checked>
+        <label for="unemployed">Unemployed</label>
+        <input type="radio" name="status" value="status" id="unemployed">
+
+        <label for="stack">Which Technology are you currently Learning?
+          <select name="stack" id="dropdown">
+            <option value="">(select one)</option>
+            <option value="frontend">Frontend Development</option>
+            <option value="backend">Backend Development</option>
+            <option value="gaming">Game Development</option>
+            <option value="ui-ux">UI-UX Designing</option>
+            <option value="data-analyst">Data Analysis</option>
+            <option value="cloud-computing">Could Computing</option>
+            <option value="quality-assurance">Quality Assurance</option>
+            <option value="devops">DevOps Deployment</option>
+          </select>
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Current Education Level</legend>
+        <label for="junior">Junior Secondary School</label> <input type="checkbox" name="edu" id="junior" value="edu">
+        <label for="senior">Senior Secondary School</label> <input type="checkbox" name="edu" id="senior" value="edu">
+        <label for="dip">National Diploma</label> <input type="checkbox" name="edu" id="dip" value="edu">
+        <label for="uni">Bachelor's Degree</label> <input type="checkbox" name="edu" id="uni" value="edu">
+        <label for="master">Master's Degree</label> <input type="checkbox" name="edu" id="master" value="edu">
+        <br><br>
+        <label for="message"> Comment:
+          <textarea name="message" id="message" placeholder="Any Suggestion on how to assist young innovative student to choose and secure career path in Tech as a startup?" rows="4" cols="40"></textarea>
+        </label>
+      </fieldset>
+        <input type="submit" id="submit">
+    </form>
+  </main>
+</body>
+</html>
